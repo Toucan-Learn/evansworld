@@ -1,4 +1,4 @@
-import {TempleView} from './engine/render.mjs?v=layout2';
+import {TempleView} from './engine/render.mjs?v=graphics-1';
 import {RunnerPhysics,initPhysics} from './engine/physics.mjs';
 import {Run} from './engine/simulation.mjs';
 import {bindSwipes} from './engine/swipe.mjs';
