@@ -1,6 +1,6 @@
 import {TempleView} from './engine/render.mjs?v=graphics-1';
-import {RunnerPhysics,initPhysics} from './engine/physics.mjs';
-import {Run} from './engine/simulation.mjs';
+import {RunnerPhysics,initPhysics} from './engine/physics.mjs?v=keep-running-1';
+import {Run} from './engine/simulation.mjs?v=keep-running-1';
 import {bindSwipes} from './engine/swipe.mjs';
 import {sampleWords,buildCourse} from './engine/course.mjs';
 const $=id=>document.getElementById(id),chapters=window.wordChapters;
