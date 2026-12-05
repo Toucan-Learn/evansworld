@@ -1,0 +1,59 @@
+TIDEWISE — 3D learning & tsunami survival prototype
+Godot 4.7.2 | macOS build + editable Godot source
+
+PLAY
+Unzip Tidewise-macOS.zip and open the Tidewise app.
+Or import project.godot into Godot 4.7.2 and press F6/F5.
+The Mac build is unsigned. If macOS blocks it, you can run the source in Godot.
+
+CONTROLS
+WASD / arrow keys: move. Space: jump.
+Hold RIGHT mouse and drag: look around (horizontal and vertical).
+Mouse wheel / trackpad scroll: zoom in and out.
+Left-drag also orbits in explore mode. Q / E: keyboard orbit.
+V: switch closer / overview camera. Build view keeps its own zoom level.
+Camera collision keeps the view outside base walls.
+B: build mode (automatically switches to overhead view).
+Click a highlighted grid cell on YOUR BASE to place a block.
+Quick right-click your blocks to reclaim one material. Dragging will only orbit.
+L: learning menu. Escape: pause or close a menu.
+
+THE LOOP
+Answer regulation, social-story and spelling questions for 8 materials.
+Build a supported base and a staircase to its top before the timer ends.
+Block dimensions: 2 x 1.4 x 2 metres. Jump up one block at a time.
+Timber costs 2 materials; stone costs 4 and lasts longer; roof blocks cost 3.
+The first wave is 5 metres high. Aim for four block layers (5.6m).
+Stand above the water when it passes: survival earns 25 coins.
+A wave that catches you returns you to shore and awards 5 practice coins.
+Each round gives 4 recovery materials. Learning is always free.
+Times-table questions give 10 extra coins. Shop: 20 coins buys 12 materials.
+Low blocks lose durability after each wave. Unsupported blocks wash away.
+Maya and Leo are local simulated neighbours who build and climb to shelter.
+
+LEARNING & SETTINGS
+Questions and pause menus stop the timer, including during the wave.
+No points are lost for a wrong answer. Try again or come back later.
+Pause > Settings selects a times table from 2 to 12 and 100/65-second rounds.
+Pause > A quiet moment offers an optional calming prompt.
+The learning content is a small editable starter bank, not a validated curriculum.
+Edit data/questions.json to add questions. The first answer in each 'a' array
+is correct; the game shuffles the displayed choices.
+Progress autosaves after building, rewards and rounds. Pause > Save also saves.
+Save location: Godot's user data folder for Tidewise (tidewise_save.json).
+
+ART DIRECTION
+Original procedural block characters and environment, with a tall curved blue
+wave, animated cellular water patterns and white crest inspired by the supplied
+Roblox reference. No Roblox assets are included.
+
+CURRENT SCOPE
+Single-player desktop prototype. NPCs are simulated, not online players.
+Three solid building pieces; no multiplayer, accounts or external services.
+Run automated checks: Godot --headless --path <project folder> -- --smoke-test
+The smoke test creates and removes a separate temporary save beside the project.
+
+GRAPHICS UPDATE
+Procedural wood grain, stone joints, roof tiles, sand and grass detail; animated
+ocean ripples and wave normals; gradient sky, atmospheric haze, coastal rocks,
+palm canopies, timber boardwalk, and plot pennant. Web-compatible renderer.

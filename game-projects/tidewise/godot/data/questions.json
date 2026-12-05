@@ -1,0 +1,21 @@
+{
+  "Regulation": [
+    {"q":"The room feels too loud and your body feels tense. What could help?","a":["Ask for a quieter space or headphones","Tell yourself you must stay uncomfortable","Shout at everyone"],"why":"Noticing how your body feels is useful. You can ask for a quieter space, use headphones, or take a break."},
+    {"q":"Your tower falls down and you feel frustrated. What can you try?","a":["Pause, breathe comfortably, then choose your next step","Break someone else's tower","Say you are bad at everything"],"why":"Frustration is okay. A pause, movement, or help from someone you trust can make the next step easier."},
+    {"q":"You notice clenched fists and a fast heartbeat. What might you say?","a":["I need a break. I will come back when I am ready.","I am never allowed to feel angry.","I have to finish right now."],"why":"All feelings are allowed. Asking for a break is a helpful way to look after yourself."},
+    {"q":"A breathing exercise does not feel good today. What can you do?","a":["Try stretching, a drink of water, or talking to a trusted adult","Keep doing it even if it hurts","Give up on asking for help"],"why":"Different strategies help different people. You can choose a safe strategy that works for you."}
+  ],
+  "Social stories": [
+    {"q":"Maya is using the blocks you wanted. What could you say?","a":["Can I have a turn when you are finished?","Give them to me now!","Take them without asking"],"why":"Asking for a turn respects both people. You can choose another activity while you wait."},
+    {"q":"A friend says they want some space. What is a helpful response?","a":["Okay. I will give you space. We can talk later.","Follow them until they talk","Tell them they cannot have a break"],"why":"People can need space without being angry with you. Respecting their request helps them feel safe."},
+    {"q":"Someone keeps teasing you after you ask them to stop. What can you do?","a":["Move somewhere safe and tell a trusted adult","Keep it secret forever","You have to solve it alone"],"why":"You deserve to feel safe. Getting support is a strong choice; teasing is not your fault."},
+    {"q":"You accidentally knock over a neighbour's wall. What could you say?","a":["Sorry, that was an accident. Can I help rebuild it?","It is your fault","Run away and blame someone else"],"why":"An apology and an offer to help can repair a mistake. Everyone makes mistakes."}
+  ],
+  "Spelling": [
+    {"q":"Choose the correct spelling for a person you like spending time with.","a":["friend","freind","frend"],"why":"Friend is spelled f-r-i-e-n-d."},
+    {"q":"Complete the sentence: We build our house ____.","a":["together","togther","togeather"],"why":"Together is spelled t-o-g-e-t-h-e-r."},
+    {"q":"Which word means to take air into and out of your lungs?","a":["breathe","brethe","breathhe"],"why":"Breathe is the action. A breath is one inhalation or exhalation."},
+    {"q":"Choose the correct spelling: I feel ____ in my strong shelter.","a":["safe","saif","sayfe"],"why":"Safe is spelled s-a-f-e."},
+    {"q":"Choose the correct spelling for something you can practise.","a":["patience","paitence","patiense"],"why":"Patience means giving yourself or other people time."}
+  ]
+}
