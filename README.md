@@ -47,3 +47,5 @@ The optional `configure_galaxy` WebMCP tool is feature-detected; a supported val
 The top Games tab has one compact **Bag Bashers** launcher. Inside the game, choose **Mike Tyson** or **Chicken Boss**, each with five levels and its own saved progress. The galaxy and selected sky stay mounted while switching tabs. Choose a game to play inside the site; use **← Games** to return.
 
 Edit game levels and balance in `public/games/bag-bashers/js/config.js`, boss behaviour/art in `js/chicken.js`, and shop/save behaviour in `js/save-shop.js`. Run `pnpm test` and `pnpm build:pages`, then publish the source and generated `docs/` together.
+
+Burj Ascent is edited in the sibling `../burj-ascent` canonical Godot project. `build:pages` synchronizes its prepared `dist/` via `scripts/sync-burj-ascent.mjs`; when that project is absent, the committed browser copy remains usable. The game project's publication instructions and helper publish subsequent updates here as part of its normal release workflow.
